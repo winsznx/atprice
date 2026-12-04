@@ -6,7 +6,7 @@ export const contentType = 'image/png';
 
 export default function Image() {
   return renderOgCard({
-    title: 'Set your price. Trade when the market meets it.',
+    title: 'Don’t take the pool’s price. Set yours.',
     description: 'Non-custodial limit orders for CashTokens, filled through Cauldron pools. Cancel any time.',
     path: '/',
     note: 'Limit orders on Bitcoin Cash',
