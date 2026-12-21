@@ -36,9 +36,9 @@
     "@atprice/core": "workspace:*",
     "@bitauth/libauth": "3.1.0-next.8",
     "@phosphor-icons/react": "2.1.10",
-    "@wizardconnect/core": "0.2.11",
-    "@wizardconnect/dapp": "0.2.8",
-    "cashscript": "0.14.0",
+    "@wizardconnect/core": "0.2.16",
+    "@wizardconnect/dapp": "0.2.14",
+    "cashscript": "0.14.1",
     "qrcode-generator": "2.0.4",
     "react": "19.3.1",
     "react-dom": "19.3.1"
