@@ -43,12 +43,12 @@
   "devDependencies": {
     "@bitauth/libauth": "3.1.0-next.8",
     "@cashlab/cauldron": "1.0.3",
-    "@cashscript/utils": "0.14.0",
-    "@types/node": "26.6.6",
+    "@cashscript/utils": "0.14.1",
+    "@types/node": "26.6.12",
     "cashc": "0.14.0",
     "cashscript": "0.14.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }
